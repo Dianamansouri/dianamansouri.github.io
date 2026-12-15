@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diana Mansouri — Mechanical Engineering & Industrial Design</title>
+<meta name="description" content="Diana Mansouri’s engineering and industrial design portfolio, from autonomous robotics to pediatric biomechanics.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="BodoniModa_400Regular_Italic.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+</head>
+<body>
+<header id="top">
+ <div class="wrap bar">
+  <a class="mark" href="#top" aria-label="Diana Mansouri home">D<i>M</i></a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#models">3D models</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="resume btn outline" href="resume.pdf" target="_blank" rel="noopener">Résumé</a>
+ </div>
+</header>
+<main id="home">
+<section class="hero wrap" aria-labelledby="name">
+ <div class="intro">
+  <div class="meta kicker">Georgia Tech <span>/</span> Atlanta, GA</div>
+  <h1 id="name">Diana<br><em>Mansouri</em></h1>
+  <p class="discipline">Mechanical Engineering <span>&amp;</span> Industrial Design</p>
+  <p class="lead">I like the moment when I can put the drawing down and pick up the part. That’s usually when I find out what I missed.</p>
+  <div class="actions"><a class="btn" href="#work">Explore my work</a><a class="textlink" href="portfolio.pdf" download="Diana_Mansouri_Portfolio.pdf"><svg width="17" height="19" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="M3 1h9l5 5v15H3zM11 1v6h6M6 12h8M6 16h6"/></svg>Portfolio PDF</a></div>
+ </div>
+ <figure class="feature">
+  <a class="drawing" href="#sandwich" aria-label="Explore the countertop sandwich maker concept">
+   <img src="concept.webp" fetchpriority="high" width="1580" height="1580" alt="Exploded concept rendering of the countertop sandwich maker with a burgundy carousel, twin cartridges and a conveyor">
+   <svg class="dial" viewBox="0 0 620 620" aria-hidden="true">
+    <g fill="none" stroke="currentColor" stroke-width="1.2">
+     <path d="M30 41h16m-8-8v16M575 41h16m-8-8v16M30 560h16m-8-8v16M575 560h16m-8-8v16"/>
+     <path d="M196 200 116 119H37M393 195l56-56h135M532 378l41-90h-93"/>
+    </g>
+    <g fill="currentColor" stroke="#f8f7f4" stroke-width="1"><circle cx="196" cy="200" r="4"/><circle cx="393" cy="195" r="4"/><circle cx="532" cy="378" r="4"/></g>
+    <g fill="currentColor" style="font:15px Mono,monospace;letter-spacing:.6px"><text x="37" y="108">CARTRIDGE</text><text x="584" y="129" text-anchor="end">CAROUSEL</text><text x="480" y="277">CONVEYOR</text></g>
+   </svg>
+  </a>
+  <figcaption class="meta">Sandwich maker <span>/</span> Concept render</figcaption>
+ </figure>
+</section>
+<section id="work" class="wrap section">
+ <div class="head"><h2>Selected <em>work</em></h2><span class="meta">2025 – 2026</span></div>
+ <div class="projects">
+  <a href="#robot" class="card"><div class="art robot"><img src="robot.jpg" alt="Labeled CAD assembly of the autonomous robot"></div>
+  <div class="meta">Robotics &amp; mechatronics · Georgia Tech</div><h3>Autonomous robot</h3><p>Redesigning a release so one pneumatic piston could deploy two arms.</p></a>
+  <a href="#sandwich" class="card"><div class="art"><img src="sketch.jpg" alt="Isometric sandwich maker concept drawn on graph paper"></div>
+  <div class="meta">Industrial design · Georgia Tech</div><h3>Countertop sandwich maker</h3><p>Turning parents’ morning routines into a countertop appliance concept.</p></a>
+  <a href="#vehicle" class="card"><div class="art"><img src="build.jpg" alt="Black wooden gravity-powered car on a workbench" loading="lazy"></div>
+  <div class="meta">Mechanical design · Kennesaw State</div><h3>Gravity-powered vehicle</h3><p>Designing a clean release for a second-place competition run.</p></a>
+  <a href="#research" class="card"><div class="art research"><img src="poster.jpg" alt="Diana presenting her team’s biomechanics poster" loading="lazy"><div class="rtitle">How<br>children<br><em>crawl</em></div></div>
+  <div class="meta">Biomechanics · Kennesaw State</div><h3>Crawling development</h3><p>Comparing how children with and without limb differences move.</p></a>
+ </div>
+</section>
+<section class="lab section" id="models"><div class="wrap labgrid">
+ <div><div class="meta">CAD &amp; fabrication</div><h2>On the <em>bench</em></h2><p class="lead">A closer look at three parts from my project files. Switch to the 3D view to rotate each model and see its geometry from another angle.</p>
+ <div id="parts" class="partlist"><button data-model="wheel" aria-pressed="true">Drivetrain wheel <small>3MF</small></button><button data-model="diana" aria-pressed="false">Print layout <small>STL</small></button><button data-model="piston" aria-pressed="false">Piston mount <small>STL</small></button></div>
+ <p id="partinfo" aria-live="polite">The recessed wheel from our third robot sprint. The hub and rim are both 19.05 mm wide.</p></div>
+ <div class="viewer">
+  <div class="modelarea">
+   <img id="still" src="wheel.webp" alt="Studio render of the drivetrain wheel" loading="lazy">
+   <canvas id="canvas" width="900" height="900" hidden tabindex="0" aria-label="Rotate the part by dragging or pressing the arrow keys"></canvas>
+  </div>
+  <div class="modes"><button id="studio" aria-pressed="true">Studio</button><button id="rotate" aria-pressed="false">Rotate in 3D</button><button id="reset" hidden>Reset view</button></div>
+  <div id="hint">Studio finishes are illustrative.</div>
+ </div>
+</div></section>
+<section id="about" class="wrap section">
+ <div class="bio"><h2>About <em>me</em></h2><div><p class="quote">I like working on problems where mechanical engineering is only part of the answer.</p>
+ <p>At Georgia Tech, I study mechanical engineering and minor in industrial design. I’m especially interested in the decisions that connect a rough sketch to a working part, from choosing a wheel size to figuring out how someone will clean a product after using it.</p>
+ <p>I’ve worked with architecture students in Bradford, England, studied energy storage through Georgia Tech’s VIP program, and been part of Georgia Tech Motorsports. Outside of engineering, I work as a fragrance brand ambassador. Talking to people all day has taught me to ask better questions and listen closely to the answers.</p></div></div>
+ <div class="observations"><div class="meta">Workshop observations &nbsp; / &nbsp; Kennesaw State</div>
+ <div class="strip">
+ <img src="pit4.jpg" loading="lazy" alt="Kennesaw State student race car"><img src="pit7.jpg" loading="lazy" alt="Front suspension and exposed spring"><img src="pit5.jpg" loading="lazy" alt="Wiring and component layout alongside the cockpit"><img src="pit2.jpg" loading="lazy" alt="White project car in the workshop">
+ </div><p class="note">A few details that caught my eye in the shop, from suspension mounting points to the space left for wiring.</p></div>
+</section>
+</main>
+<main id="case" class="wrap" hidden tabindex="-1"></main>
+<footer id="contact"><div class="wrap"><div class="meta">Summer 2027 internships</div><h2>Get in <em>touch</em></h2><a class="email" href="mailto:diana.mansouri@yahoo.com">diana.mansouri@yahoo.com</a>
+<div class="foot"><a href="#top" class="mark" aria-label="Home">D<i>M</i></a><a href="resume.pdf" target="_blank" rel="noopener">Résumé</a><a href="portfolio.pdf" download="Diana_Mansouri_Portfolio.pdf">Portfolio PDF</a><a href="#work">All projects</a></div></div></footer>
+<dialog id="zoom"><button type="button" aria-label="Close enlarged image">Close</button><img alt=""><p></p></dialog>
+</body></html>
